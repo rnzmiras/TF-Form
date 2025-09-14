@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Student Tuition Form</title>
+   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="form-section" style="margin-top: 30px;">
+            <h3>Student Tuition Form</h3>
+            <form id="tuitionForm">
+                <div class="form-group">
+                    <label for="studentId">Student ID:</label>
+                    <input type="text" id="studentId" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="course">Course:</label>
+                    <input type="text" id="course" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="yearLevel">Year Level</label>
+                    <select id="yearLevel" class="form-control" required>
+                        <option value="">--Select Year Level--</option>
+                        <option>1st year</option>
+                        <option>2nd year</option>
+                        <option>3rd year</option>
+                        <option>4th year</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="units">Total Units Enrolled:</label>
+                    <input type="number" id="units" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="price">Price per Unit:</label>
+                    <input type="number" id="price" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn btn-default">Compute</button>
+            </form>
+
+            <div id="result" style="margin-top: 15px;"></div>
+        </div>
+
+        <div class="list-section" style="margin-top: 50px;">
+            <h3>Saved Records (Table)</h3>
+            <table id="recordsTable" class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Full Name</th>
+                        <th>Course</th>
+                        <th>Year Level</th>
+                        <th>Units</th>
+                        <th>Price/Unit</th>
+                        <th>Total Amount</th>
+                        <th class>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

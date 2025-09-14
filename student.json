@@ -1,0 +1,29 @@
+[
+    {
+        "studentId": "S001",
+        "fullname": "Nabi Jansen",
+        "course": "BSIT",
+        "yearlevel": "1st Year",
+        "units": 21,
+        "pricePerUnit": 1500,
+        "totalAmount": 31500
+    },
+    {
+        "studentId": "S002",
+        "fullname": "DanaBell Catamio",
+        "course": "Psychology",
+        "yearlevel": "2nt Year",
+        "units": 21,
+        "pricePerUnit": 1500,
+        "totalAmount": 31500
+    },
+    {
+        "studentId": "S003",
+        "fullname": "JC Calamigan",
+        "course": "BSCS",
+        "yearlevel": "1st Year",
+        "units": 21,
+        "pricePerUnit": 1500,
+        "totalAmount": 31500
+    }
+]
