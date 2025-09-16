@@ -9,7 +9,7 @@ fetch('student.json')
     console.error('Failed to load student.json:', error);
   });
 
-let editIndex = -1; // Track row being edited
+let editIndex = -1; 
 
 function addRowToTable(student) {
   const tbody = document.querySelector("#recordsTable tbody");
@@ -18,7 +18,7 @@ function addRowToTable(student) {
     <td>${student.studentId}</td>
     <td>${student.fullname}</td>
     <td>${student.course}</td>
-    <td>${student.yearLevel}</td>
+    <td>${student.yearlevel}</td>
     <td>${student.units}</td>
     <td>${student.pricePerUnit.toFixed(2)}</td>
     <td>${student.totalAmount.toFixed(2)}</td>
@@ -67,12 +67,11 @@ document.getElementById("tuitionForm").addEventListener("submit", function(e) {
       return;
     }
 
-    // Add to table
     addRowToTable({
       studentId: studentId,
       fullname: fullName,
       course: course,
-      yearLevel: yearLevel,
+      yearlevel: yearLevel, 
       units: units,
       pricePerUnit: price,
       totalAmount: total
